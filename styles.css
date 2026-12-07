@@ -104,8 +104,8 @@ main {
 
 .wordmark-logo {
   display: block;
-  width: 62px;
-  height: 62px;
+  width: 100px;
+  height: 100px;
   object-fit: contain;
   object-position: left center;
 }
@@ -1322,8 +1322,8 @@ h2 em {
   }
 
   .wordmark-logo {
-    width: 58px;
-    height: 58px;
+    width: 90px;
+    height: 90px;
   }
 
   .wordmark-caption {
