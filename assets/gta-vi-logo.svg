@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" role="img" aria-label="Grand Theft Auto VI">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4a35ad"/>
+      <stop offset="0.48" stop-color="#dc3b9c"/>
+      <stop offset="0.78" stop-color="#ff4a82"/>
+      <stop offset="1" stop-color="#ff9b45"/>
+    </linearGradient>
+  </defs>
+  <path d="M66 24H254L380 307L506 24H694L402 478Z" fill="url(#panel)" stroke="#171b70" stroke-width="18" stroke-linejoin="miter"/>
+  <path d="M530 24H694V478H530Z" fill="url(#panel)" stroke="#171b70" stroke-width="18"/>
+  <path d="M78 38H242L380 349" fill="none" stroke="#ff78b7" stroke-width="8" opacity="0.8"/>
+  <g fill="#fff" stroke="#11142f" stroke-width="12" stroke-linejoin="round" paint-order="stroke fill">
+    <text x="380" y="306" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="106" font-weight="900" letter-spacing="-5">grand</text>
+    <text x="380" y="387" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="106" font-weight="900" letter-spacing="-5">theft</text>
+    <text x="380" y="468" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-size="106" font-weight="900" letter-spacing="-5">auto</text>
+  </g>
+  <path d="M240 186H520V324H240Z" fill="#fff" stroke="#11142f" stroke-width="12" stroke-linejoin="round" paint-order="stroke fill"/>
+  <text x="380" y="290" text-anchor="middle" fill="#11142f" stroke="#fff" stroke-width="5" paint-order="stroke fill" font-family="Impact, Arial Black, sans-serif" font-size="92" font-weight="900" letter-spacing="-4">Grand</text>
+  <text x="380" y="374" text-anchor="middle" fill="#fff" stroke="#11142f" stroke-width="12" paint-order="stroke fill" font-family="Impact, Arial Black, sans-serif" font-size="102" font-weight="900" letter-spacing="-4">THEFT</text>
+  <text x="380" y="458" text-anchor="middle" fill="#fff" stroke="#11142f" stroke-width="12" paint-order="stroke fill" font-family="Impact, Arial Black, sans-serif" font-size="102" font-weight="900" letter-spacing="-4">AUTO</text>
+</svg>

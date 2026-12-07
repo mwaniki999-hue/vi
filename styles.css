@@ -97,27 +97,17 @@ main {
 .wordmark {
   position: relative;
   display: inline-flex;
-  align-items: baseline;
-  font-family: var(--font-display);
-  font-size: 25px;
-  font-weight: 700;
-  letter-spacing: -2px;
+  height: 52px;
+  align-items: center;
+  gap: 11px;
 }
 
-.wordmark-gta {
-  color: var(--white);
-}
-
-.wordmark-vi {
-  margin-left: 3px;
-  color: #ff91c9;
-  font-family: "Bodoni MT", "Didot", "Times New Roman", serif;
-  font-size: 1.14em;
-  font-style: italic;
-  font-weight: 700;
-  letter-spacing: -3px;
-  -webkit-text-stroke: 0.35px #ffdaeb;
-  text-shadow: 1px 2px 0 #86104e, 0 0 14px rgb(255 0 127 / 58%);
+.wordmark-logo {
+  display: block;
+  width: 62px;
+  height: 62px;
+  object-fit: contain;
+  object-position: left center;
 }
 
 .wordmark-caption {
@@ -1328,7 +1318,12 @@ h2 em {
   }
 
   .wordmark {
-    font-size: 22px;
+    height: 48px;
+  }
+
+  .wordmark-logo {
+    width: 58px;
+    height: 58px;
   }
 
   .wordmark-caption {
